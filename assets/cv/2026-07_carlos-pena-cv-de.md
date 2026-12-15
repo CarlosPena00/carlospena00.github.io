@@ -2,7 +2,7 @@
 name: Carlos Henrique Caloete Pena
 header:
   - text: |
-      <span style="font-size: 1.2em; font-weight: bold;">Lead Data Engineer</span>
+      <span style="font-size: 1.2em; font-weight: bold;">Lead Data &amp; AI | Data Engineering · Machine Learning · Generative AI</span>
   - text: <span class="iconify" data-icon="tabler:phone"></span> (+55) 81 9 9168-5843
     newLine: true
   - text: <span class="iconify" data-icon="tabler:mail"></span> carloshenriquecpena@gmail.com
@@ -22,7 +22,7 @@ header:
 
 ## Summary
 
-Lead Data Engineer with 8+ years and an M.Sc. in Computer Science (UFPE, GPA 4.0/4.0). Currently leading a multi-squad R&D group that spans both sides of the data/AI boundary: dimensional warehouses and event-driven services alongside computer vision and LLM systems, all running in production at retail scale.
+Data & AI leader with 8+ years of experience and an M.Sc. in Computer Science (UFPE, GPA 4.0/4.0). Currently leading 6 squads (~17 data engineers, data scientists, and backend developers) at a top-5 Brazilian retailer, across data platform, search, computer vision, and generative AI. Combines people leadership (hiring, performance reviews, career development) with hands-on architecture: a BigQuery dimensional warehouse, event-driven platforms, and ML/LLM systems in production. Recent results include +9.6% search CTR from semantic embeddings, a shipping system serving 13K+ concurrent users on Black Friday, and an MCP platform giving ~36 internal users governed self-service data access. IT Professional of the Year 2023.
 
 
 ## Experience
@@ -36,7 +36,7 @@ Lead Data Engineer with 8+ years and an M.Sc. in Computer Science (UFPE, GPA 4.0
 
 - **Lead** 6 cross-functional agile squads (~17 data engineers, data scientists, and backend developers) across data platform, computer vision, search, and generative AI, owning delivery alignment with Product Owners plus hiring, performance reviews, and career development.
 - **Migrated** enterprise analytics off a legacy **Oracle** system into **BigQuery**, decoupling reporting from the operational database.
-- **Modeled** the warehouse as Kimball star schemas across Bronze/Silver/Gold layers: 30+ models spanning conformed dimensions (branch, category, product, customer, date) over sales, inventory, and pricing facts, orchestrated with **SQLMesh** and **Dagster** with continuous testing, schema contracts, and lineage. Now extending into operational workflows, starting with automated price calculation (in development).
+- **Modeled** the warehouse as Kimball star schemas across Bronze/Silver/Gold layers: 30+ models spanning conformed dimensions (branch, category, product, customer, date) over sales, inventory, and pricing facts, orchestrated with **SQLMesh** and **Dagster** with continuous testing, schema contracts, and lineage.
 - **Shipped** **semantic search** for long-tail queries using AWS SageMaker-hosted embeddings, increasing CTR by +3.4 pp (+9.6% relative) with no material impact on response latency.
 - **Built and scaled** the product **catalog** platform from initial design (MongoDB, RabbitMQ) to an event-driven architecture (FastAPI, FastStream) centralizing inventory, pricing, and media, with Google Merchant Center integration; load-tested (k6) to 55 req/s per pod.
 - **Delivered** a secure FastAPI/FastMCP platform exposing enterprise data (Oracle, GCP, internal APIs) to LLM agents via MCP interfaces, with authentication, rate limiting, and governance controls, giving ~36 internal users self-service access without direct database exposure.
@@ -116,13 +116,13 @@ Bachelor of Science in Computer Engineering - GPA 8.67/10 (2nd in class)
 
 **Programming Languages:** Python, SQL, PL/SQL, C/C++
 
-**AI and Machine Learning:** Computer Vision, Deep Learning, Machine Learning, PyTorch, Generative AI, RAG, OpenCV, MCP
+**AI and Machine Learning:** Machine Learning, Deep Learning, Computer Vision, Generative AI, LLM agents, RAG, MCP, Semantic Search, A/B Experimentation, PyTorch, OpenCV
 
 **Data and Cloud:** AWS (EKS, SageMaker, ECR, S3), GCP (BigQuery), Oracle, PostgreSQL, Elasticsearch, MongoDB, Redis, RabbitMQ, Dagster (Airflow equivalent), SQLMesh (dbt equivalent), Pandas, Polars
 
 **Tools and Practices:** Git, GitLab CI/CD, Docker, Kubernetes, Rancher, FastAPI, FastStream, n8n, k6, Agile/Scrum
 
-**Leadership:** Hiring and mentoring, performance management, stakeholder alignment, cross-functional delivery
+**Leadership:** Multi-squad management, hiring and mentoring, performance management, technical roadmap, stakeholder alignment, cross-functional delivery
 
 **Spoken Languages:** Portuguese (native), English (full professional proficiency)
 
